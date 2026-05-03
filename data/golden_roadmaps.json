@@ -1,20 +1,1040 @@
 [
   {
-    "instruction": "Generate a career roadmap for a Frontend Engineer at beginner level.",
+    "instruction": "Generate a career roadmap for a Senior UI/UX Designer at intermediate level with 15 hours/week commitment.",
     "output": {
-      "role": "Frontend Engineer",
+      "role": "Senior UI/UX Designer",
       "milestones": [
         {
-          "title": "Foundation of the Web",
-          "description": "Learn how the internet works and master the structure and styling of web pages.",
-          "tasks": ["Semantic HTML5", "CSS Box Model", "Flexbox & Grid"],
-          "resources": ["MDN Web Docs", "FreeCodeCamp"]
+          "title": "Design Foundations",
+          "description": "Build a solid understanding of visual design principles, color theory, typography, and Gestalt psychology that underpin every great user interface.",
+          "tasks": [
+            "Study the 10 core principles of visual design: contrast, alignment, proximity, repetition",
+            "Master type scales, font pairing, and hierarchy using real product screenshots",
+            "Build a personal color palette using HSL theory and accessibility contrast ratios (WCAG AA)",
+            "Recreate 3 real-world UI screens from scratch to train your eye",
+            "Document a UI teardown explaining the design decisions of a popular app"
+          ],
+          "resources": [
+            "Refactoring UI (book by Adam Wathan & Steve Schoger)",
+            "Google Fonts Knowledge",
+            "Laws of UX (lawsofux.com)"
+          ]
         },
         {
-          "title": "Modern JavaScript",
-          "description": "Move beyond basic scripts to understanding ES6+, async/await, and DOM manipulation.",
-          "tasks": ["ES6 Modules", "Fetch API", "Closures & Scope"],
-          "resources": ["JavaScript.info", "Eloquent JavaScript"]
+          "title": "Figma Mastery",
+          "description": "Develop professional-level proficiency in Figma, including components, auto-layout, variables, and design token management for scalable UI work.",
+          "tasks": [
+            "Master Auto Layout v4: nested frames, gap, padding, and min/max sizing",
+            "Build a reusable component library with variants and interactive states",
+            "Implement Figma Variables for color tokens, spacing, and typography",
+            "Create a high-fidelity prototype with smart animate transitions",
+            "Use Figma Dev Mode to inspect and hand off a design to a developer"
+          ],
+          "resources": [
+            "Figma Official YouTube Channel",
+            "DesignCourse on YouTube",
+            "Figma Community — UI Kits & Templates"
+          ]
+        },
+        {
+          "title": "User Research & Strategy",
+          "description": "Learn the methods and mindset of user-centered design: how to discover real problems, synthesize insights, and translate research into validated design decisions.",
+          "tasks": [
+            "Conduct 5 moderated user interviews using a discussion guide",
+            "Build user personas and journey maps based on real interview data",
+            "Apply the Jobs-to-be-Done (JTBD) framework to reframe product problems",
+            "Run a usability test on an existing product and document 5 actionable findings",
+            "Create an assumption map and prioritize with a 2x2 risk/impact matrix"
+          ],
+          "resources": [
+            "Nielsen Norman Group Articles (nngroup.com)",
+            "Just Enough Research (book by Erika Hall)",
+            "UX Research Checklists — UX Collective on Medium"
+          ]
+        },
+        {
+          "title": "Interaction & Motion Design",
+          "description": "Elevate your designs from static screens to living interfaces by mastering microinteractions, animation principles, and motion tooling used in production.",
+          "tasks": [
+            "Study Disney's 12 principles of animation and apply 5 to UI transitions",
+            "Design microinteractions for form validation, button states, and loading feedback",
+            "Build an animated prototype in Framer using code overrides",
+            "Export and integrate a Lottie animation into a mobile prototype",
+            "Audit a product's motion design and write a motion style guide for it"
+          ],
+          "resources": [
+            "Framer Docs & Framer University",
+            "LottieFiles (lottiefiles.com)",
+            "Motion Design for the Web — Val Head on YouTube"
+          ]
+        },
+        {
+          "title": "Design Systems",
+          "description": "Learn to build and maintain scalable design systems that bridge design and engineering, covering token architecture, documentation, and governance.",
+          "tasks": [
+            "Audit an existing UI and extract a foundational token set (color, spacing, radius, shadow)",
+            "Build a Figma component library with 20+ components following atomic design principles",
+            "Document a component in Storybook: stories, controls, and accessibility notes",
+            "Write a contribution guide for a design system (how to add/update components)",
+            "Version and release a design system update using a changelog"
+          ],
+          "resources": [
+            "Design Systems by Alla Kholmatova (book)",
+            "Storybook Official Docs (storybook.js.org)",
+            "Tokens Studio for Figma (plugin)"
+          ]
+        },
+        {
+          "title": "Professional Portfolio",
+          "description": "Package your skills into a compelling portfolio that demonstrates strategic thinking, process depth, and measurable impact across 3–5 case studies.",
+          "tasks": [
+            "Write 3 detailed case studies: problem, research, process, solution, outcome/metrics",
+            "Build a portfolio site using Webflow or Notion with a custom domain",
+            "Publish your design system on Figma Community with documentation",
+            "Post your work to Behance and Dribbble with annotated process breakdowns",
+            "Prepare a 5-minute portfolio walkthrough presentation for job interviews"
+          ],
+          "resources": [
+            "Bestfolios.com (portfolio inspiration)",
+            "Webflow University",
+            "Behance & Dribbble"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "instruction": "Generate a career roadmap for a Backend Architect (Node.js/Go) at intermediate level with 20 hours/week commitment.",
+    "output": {
+      "role": "Backend Architect",
+      "milestones": [
+        {
+          "title": "Systems & Network Foundations",
+          "description": "Build the mental model of how computers and networks operate — the substrate on which all backend systems are built.",
+          "tasks": [
+            "Study the OSI model and understand how HTTP/1.1, HTTP/2, and HTTP/3 differ",
+            "Learn TCP vs UDP trade-offs and where each protocol fits in backend design",
+            "Understand OS fundamentals: processes, threads, I/O scheduling, and file descriptors",
+            "Explore DNS resolution and how load balancers distribute traffic",
+            "Implement a raw TCP echo server in both Node.js and Go"
+          ],
+          "resources": [
+            "Computer Networking: A Top-Down Approach (Kurose & Ross)",
+            "Hussein Nasser on YouTube (backend/networking deep dives)",
+            "CS50: Introduction to Computer Science (Harvard OpenCourseWare)"
+          ]
+        },
+        {
+          "title": "Node.js & Go Language Mastery",
+          "description": "Develop deep proficiency in the language runtimes: Node.js event loop internals and Go's goroutine-based concurrency model.",
+          "tasks": [
+            "Master Node.js event loop phases: timers, I/O callbacks, poll, check, close",
+            "Implement worker threads and cluster mode for CPU-bound Node.js tasks",
+            "Learn Go types, interfaces, error handling idioms, and defer/panic/recover",
+            "Build concurrent pipelines using goroutines, channels, and select statements",
+            "Profile a Node.js app with clinic.js and a Go app with pprof"
+          ],
+          "resources": [
+            "Node.js Official Docs (nodejs.org)",
+            "The Go Programming Language (Donovan & Kernighan book)",
+            "TechWorld with Nana — Go tutorials on YouTube"
+          ]
+        },
+        {
+          "title": "API Design & Protocols",
+          "description": "Design robust, versioned APIs that clients can rely on, spanning REST, GraphQL, and gRPC, backed by clear contracts and documentation.",
+          "tasks": [
+            "Design a RESTful API following OpenAPI 3.1 spec with proper status codes and error shapes",
+            "Build a GraphQL API with Apollo Server including N+1 protection via DataLoader",
+            "Implement a gRPC service with bidirectional streaming in Go using protobuf",
+            "Version an API and implement backwards-compatible schema evolution strategies",
+            "Write an API style guide covering naming, pagination, and error response format"
+          ],
+          "resources": [
+            "API Design Patterns (JJ Geewax book)",
+            "Apollo GraphQL Docs (apollographql.com)",
+            "gRPC Official Docs (grpc.io)"
+          ]
+        },
+        {
+          "title": "Data & Persistence",
+          "description": "Master relational and non-relational databases, caching strategies, and ORM/query builder tooling for production-grade data access.",
+          "tasks": [
+            "Design a normalized PostgreSQL schema and write complex queries using window functions and CTEs",
+            "Use Prisma (Node.js) or GORM (Go) for type-safe database access and migrations",
+            "Implement Redis for session storage, rate limiting, and pub/sub messaging",
+            "Benchmark query performance with EXPLAIN ANALYZE and add appropriate indexes",
+            "Design a database migration strategy with zero-downtime rollback support"
+          ],
+          "resources": [
+            "Prisma Docs (prisma.io)",
+            "Use The Index, Luke (use-the-index-luke.com)",
+            "Redis University (university.redis.com)"
+          ]
+        },
+        {
+          "title": "Scalability & Distributed Systems",
+          "description": "Design systems that handle growth gracefully using microservices patterns, event-driven architecture, and proven distributed systems primitives.",
+          "tasks": [
+            "Decompose a monolith into microservices with well-defined domain boundaries",
+            "Implement an event-driven workflow using Apache Kafka (producers, consumers, consumer groups)",
+            "Use BullMQ for reliable background job processing with retry and backoff strategies",
+            "Apply CQRS and event sourcing to a write-heavy aggregate",
+            "Design a circuit breaker and rate limiter to protect downstream services"
+          ],
+          "resources": [
+            "Designing Data-Intensive Applications (Martin Kleppmann book)",
+            "Kafka: The Definitive Guide (O'Reilly)",
+            "ByteByteGo on YouTube (system design)"
+          ]
+        },
+        {
+          "title": "Professional Portfolio",
+          "description": "Demonstrate architectural depth through open-source contributions, detailed system design documents, and a curated GitHub profile that tells your engineering story.",
+          "tasks": [
+            "Contribute to 2 open-source Node.js or Go projects (bug fix + feature PR)",
+            "Write a system design document for a distributed service you've built (ADR format)",
+            "Build and publish an npm or Go module used by at least one external project",
+            "Prepare 3 system design interview answers with diagrams (e.g., URL shortener, rate limiter, chat system)",
+            "Write 2 technical blog posts explaining architecture decisions on dev.to or personal site"
+          ],
+          "resources": [
+            "GitHub (github.com)",
+            "roadmap.sh/backend",
+            "System Design Interview (Alex Xu book)"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "instruction": "Generate a career roadmap for an AI/ML Research Engineer at beginner level with 20 hours/week commitment.",
+    "output": {
+      "role": "AI/ML Research Engineer",
+      "milestones": [
+        {
+          "title": "Mathematical Foundations",
+          "description": "Build the mathematical intuition required to understand machine learning algorithms from first principles: linear algebra, calculus, probability, and statistics.",
+          "tasks": [
+            "Master vector operations, matrix multiplication, eigenvalues, and SVD",
+            "Understand partial derivatives, chain rule, and gradient descent geometrically",
+            "Study probability distributions, Bayes' theorem, and maximum likelihood estimation",
+            "Implement NumPy versions of matrix operations and gradient descent from scratch",
+            "Complete MIT OCW 18.06 (Linear Algebra) problem sets"
+          ],
+          "resources": [
+            "MIT OpenCourseWare — Mathematics for Machine Learning",
+            "3Blue1Brown (YouTube — Essence of Linear Algebra & Calculus series)",
+            "Mathematics for Machine Learning (Deisenroth, Faisal, Ong — free PDF)"
+          ]
+        },
+        {
+          "title": "Classical Machine Learning",
+          "description": "Learn the foundational supervised and unsupervised ML algorithms, their assumptions, failure modes, and how to evaluate them rigorously.",
+          "tasks": [
+            "Implement linear regression and logistic regression with gradient descent from scratch",
+            "Master decision trees, random forests, and gradient boosting (XGBoost/LightGBM)",
+            "Apply unsupervised methods: k-means, DBSCAN, PCA for dimensionality reduction",
+            "Build an end-to-end ML pipeline with scikit-learn: preprocessing, cross-validation, hyperparameter tuning",
+            "Evaluate models properly: precision/recall, ROC-AUC, calibration, and leakage detection"
+          ],
+          "resources": [
+            "scikit-learn Official Docs (scikit-learn.org)",
+            "Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow (Aurélien Géron book)",
+            "StatQuest with Josh Starmer on YouTube"
+          ]
+        },
+        {
+          "title": "Deep Learning",
+          "description": "Develop practical and theoretical command of neural networks, from MLPs to convolutional and recurrent architectures, using PyTorch as the primary framework.",
+          "tasks": [
+            "Build a neural network in pure PyTorch: forward pass, loss, backprop, optimizer loop",
+            "Train a CNN for image classification and understand receptive fields and pooling",
+            "Implement an LSTM for sequence modeling and understand vanishing gradients",
+            "Fine-tune a pretrained ResNet model using transfer learning on a custom dataset",
+            "Complete fast.ai Part 1: Practical Deep Learning for Coders"
+          ],
+          "resources": [
+            "fast.ai (course.fast.ai)",
+            "PyTorch Official Docs & Tutorials (pytorch.org)",
+            "Andrej Karpathy on YouTube (Neural Networks: Zero to Hero)"
+          ]
+        },
+        {
+          "title": "LLMs & Applied AI",
+          "description": "Gain hands-on experience with large language models: prompting, fine-tuning, retrieval-augmented generation, and building production-ready AI applications.",
+          "tasks": [
+            "Use the HuggingFace Transformers library to load, run, and compare LLMs",
+            "Fine-tune a small LLM (e.g., Mistral-7B) using LoRA/QLoRA on a custom dataset",
+            "Build a RAG pipeline: document chunking, embedding, vector store (FAISS/Chroma), retrieval",
+            "Implement a tool-calling agent using LangChain or LlamaIndex",
+            "Evaluate LLM outputs with RAGAS or custom evaluation frameworks"
+          ],
+          "resources": [
+            "HuggingFace Docs & HuggingFace Course (huggingface.co/learn)",
+            "LangChain Docs (langchain.com)",
+            "Deeplearning.ai Short Courses (deeplearning.ai)"
+          ]
+        },
+        {
+          "title": "Research Practice",
+          "description": "Develop the habits and tools of a research engineer: reading papers critically, running reproducible experiments, and tracking results systematically.",
+          "tasks": [
+            "Read and present 10 seminal papers (Attention is All You Need, ResNet, BERT, GPT-3, LoRA)",
+            "Implement a paper from scratch and reproduce its key results on a benchmark dataset",
+            "Set up experiment tracking with Weights & Biases: log metrics, hyperparams, and artifacts",
+            "Write a research summary blog post that explains a paper to a general ML audience",
+            "Use arXiv Sanity Preserver to curate and stay current with new publications"
+          ],
+          "resources": [
+            "arXiv.org (arxiv.org)",
+            "Weights & Biases Docs (wandb.ai)",
+            "The Batch Newsletter by deeplearning.ai"
+          ]
+        },
+        {
+          "title": "Professional Portfolio",
+          "description": "Establish credibility in the ML community through competition results, open model contributions, and a public body of work on HuggingFace and GitHub.",
+          "tasks": [
+            "Compete in 2 Kaggle competitions and write a detailed solution notebook for each",
+            "Publish a fine-tuned or custom model on HuggingFace Hub with a model card",
+            "Open-source an ML utility library or training script with documentation",
+            "Build a demo app for one of your models using Gradio or Streamlit",
+            "Prepare an ML system design presentation covering data pipeline, model training, and serving"
+          ],
+          "resources": [
+            "Kaggle (kaggle.com)",
+            "HuggingFace Hub (huggingface.co)",
+            "Gradio Docs (gradio.app)"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "instruction": "Generate a career roadmap for a Cybersecurity Analyst at beginner level with 15 hours/week commitment.",
+    "output": {
+      "role": "Cybersecurity Analyst",
+      "milestones": [
+        {
+          "title": "Networking & OS Fundamentals",
+          "description": "Build a strong technical foundation in networking protocols and operating system internals — the bedrock knowledge every security practitioner depends on.",
+          "tasks": [
+            "Master the TCP/IP stack: ARP, DNS, DHCP, HTTP, TLS handshake, and common ports",
+            "Capture and analyze real network traffic using Wireshark and write display filters",
+            "Harden a Linux server: disable unused services, configure UFW, manage users and sudo",
+            "Understand Windows Active Directory fundamentals: GPO, LDAP, Kerberos authentication",
+            "Set up a home lab using VirtualBox with isolated attacker and victim VMs"
+          ],
+          "resources": [
+            "Professor Messer's CompTIA Network+ Course (professormesser.com)",
+            "TryHackMe — Pre-Security Learning Path (tryhackme.com)",
+            "Linux Command Line (William Shotts — free online)"
+          ]
+        },
+        {
+          "title": "Defensive Security & SOC Operations",
+          "description": "Learn how security operations centers work: log analysis, SIEM tooling, alert triage, and incident detection workflows.",
+          "tasks": [
+            "Deploy an ELK Stack (Elasticsearch, Logstash, Kibana) and ingest system logs",
+            "Write detection rules in Sigma and map them to the MITRE ATT&CK framework",
+            "Simulate an attack and trace it through logs: login, lateral movement, exfiltration",
+            "Complete TryHackMe's SOC Level 1 learning path",
+            "Write an incident report documenting a simulated alert triage from detection to resolution"
+          ],
+          "resources": [
+            "TryHackMe SOC Level 1 Path (tryhackme.com)",
+            "MITRE ATT&CK Framework (attack.mitre.org)",
+            "Blue Team Labs Online (blueteamlabs.online)"
+          ]
+        },
+        {
+          "title": "Offensive Security & Ethical Hacking",
+          "description": "Understand how attackers think and operate by learning offensive techniques in authorized lab environments — a prerequisite for effective defense.",
+          "tasks": [
+            "Complete HackTheBox Starting Point machines (Tier 0 → Tier 2)",
+            "Learn the phases of a penetration test: recon, scanning, exploitation, post-exploitation, reporting",
+            "Use Metasploit Framework to exploit a vulnerable VM (Metasploitable2)",
+            "Perform web app attacks on DVWA: SQLi, XSS, CSRF, file inclusion",
+            "Write a professional penetration test report for a lab exercise"
+          ],
+          "resources": [
+            "HackTheBox Academy (hackthebox.com)",
+            "Metasploit Unleashed (offensive-security.com/metasploit-unleashed)",
+            "The Web Application Hacker's Handbook (book)"
+          ]
+        },
+        {
+          "title": "Web & Cloud Security",
+          "description": "Apply security knowledge to modern attack surfaces: web applications and cloud infrastructure, focusing on the most exploited vulnerability classes.",
+          "tasks": [
+            "Study OWASP Top 10 and reproduce each vulnerability in a lab environment",
+            "Use Burp Suite Community to intercept, modify, and replay HTTP requests",
+            "Review AWS IAM misconfigurations: overly permissive roles, S3 bucket exposure, SSRF",
+            "Complete PortSwigger Web Security Academy labs (free, browser-based)",
+            "Scan a web app with OWASP ZAP and write a finding report with CVSS scores"
+          ],
+          "resources": [
+            "PortSwigger Web Security Academy (portswigger.net/web-security)",
+            "OWASP Top 10 (owasp.org)",
+            "Cloud Security Alliance — CCM (cloudsecurityalliance.org)"
+          ]
+        },
+        {
+          "title": "Certifications & Compliance",
+          "description": "Validate your knowledge with industry-recognized certifications and understand the compliance frameworks that drive enterprise security programs.",
+          "tasks": [
+            "Pass CompTIA Security+ SY0-701 (study + 2 practice exams)",
+            "Study ISO/IEC 27001 controls and understand an ISMS scope and risk register",
+            "Learn GDPR and HIPAA basics: data classification, breach notification requirements",
+            "Complete CEH (Certified Ethical Hacker) study materials and practice labs",
+            "Build a compliance checklist for a fictional company using NIST CSF"
+          ],
+          "resources": [
+            "Professor Messer's CompTIA Security+ Course (professormesser.com)",
+            "EC-Council CEH Study Guide",
+            "NIST Cybersecurity Framework (nist.gov)"
+          ]
+        },
+        {
+          "title": "Professional Portfolio",
+          "description": "Establish your security reputation through bug bounty participation, CTF write-ups, a documented home lab, and a polished GitHub profile.",
+          "tasks": [
+            "Submit 3 valid bug bounty reports on HackerOne or Bugcrowd (start with VDPs)",
+            "Compete in 2 CTF competitions (e.g., PicoCTF, CTFtime events) and write detailed write-ups",
+            "Document your home lab architecture: network diagram, tools deployed, simulated attacks",
+            "Build a detection rule repository on GitHub with Sigma rules and MITRE ATT&CK mapping",
+            "Create a LinkedIn security profile showcasing certifications, CTF rankings, and write-ups"
+          ],
+          "resources": [
+            "HackerOne (hackerone.com)",
+            "CTFtime (ctftime.org)",
+            "PicoCTF (picoctf.org)"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "instruction": "Generate a career roadmap for a Mobile Developer (Flutter) at beginner level with 15 hours/week commitment.",
+    "output": {
+      "role": "Flutter Mobile Developer",
+      "milestones": [
+        {
+          "title": "Dart Language Foundations",
+          "description": "Master the Dart programming language before touching Flutter — strong type system, null safety, async/await, and OOP principles are all essential.",
+          "tasks": [
+            "Complete DartPad exercises covering variables, types, functions, and null safety",
+            "Implement OOP concepts in Dart: classes, inheritance, mixins, abstract classes",
+            "Write async code using Future, async/await, and Stream",
+            "Understand Dart collections: List, Set, Map, and higher-order functions (map, where, fold)",
+            "Build a CLI task manager in Dart to solidify language fundamentals"
+          ],
+          "resources": [
+            "Dart Official Docs & Language Tour (dart.dev)",
+            "Flutter & Dart — The Complete Guide (Academind on Udemy)",
+            "DartPad (dartpad.dev)"
+          ]
+        },
+        {
+          "title": "Flutter Core & Navigation",
+          "description": "Build a deep understanding of the Flutter widget tree, layout system, and modern declarative navigation using GoRouter.",
+          "tasks": [
+            "Understand the difference between Stateless and Stateful widgets and when to use each",
+            "Master Flutter layout: Row, Column, Stack, Expanded, Flexible, and ConstrainedBox",
+            "Build a multi-screen app using GoRouter with named routes and path parameters",
+            "Implement theming with ThemeData: colors, text styles, and dark mode support",
+            "Use Flutter DevTools to inspect the widget tree and identify layout issues"
+          ],
+          "resources": [
+            "Flutter Official Docs (flutter.dev)",
+            "Flutter YouTube Channel (official)",
+            "GoRouter Docs (pub.dev/packages/go_router)"
+          ]
+        },
+        {
+          "title": "State Management",
+          "description": "Learn to manage application state predictably at scale using Riverpod, the current industry-standard state management solution for Flutter.",
+          "tasks": [
+            "Understand the difference between ephemeral state (setState) and app state",
+            "Master Riverpod providers: Provider, StateProvider, FutureProvider, StreamProvider, and NotifierProvider",
+            "Implement a shopping cart feature with state persistence using Riverpod",
+            "Compare Riverpod vs Bloc: understand when to use each architecture",
+            "Test a Riverpod provider using flutter_test and ProviderContainer"
+          ],
+          "resources": [
+            "Riverpod Docs (riverpod.dev)",
+            "Very Good Ventures Blog (verygood.ventures/blog)",
+            "Flutter Bloc Library Docs (bloclibrary.dev)"
+          ]
+        },
+        {
+          "title": "Data & Backend Integration",
+          "description": "Connect Flutter apps to real backends and local storage, covering REST APIs, Supabase, Firebase, and on-device persistence.",
+          "tasks": [
+            "Fetch data from a REST API using Dio with interceptors, error handling, and retry logic",
+            "Integrate Supabase for authentication, database queries, and realtime subscriptions",
+            "Use Hive for fast local data persistence with typed adapters",
+            "Implement offline-first behavior: cache data locally, sync when online",
+            "Handle platform-specific JSON serialization using json_serializable and freezed"
+          ],
+          "resources": [
+            "Supabase Flutter Docs (supabase.com/docs/reference/dart)",
+            "Dio Package Docs (pub.dev/packages/dio)",
+            "Hive Docs (docs.hivedb.dev)"
+          ]
+        },
+        {
+          "title": "Advanced Features & Native Integration",
+          "description": "Push beyond basic apps with advanced animations, platform channels for native device capabilities, and push notification handling.",
+          "tasks": [
+            "Build animated transitions using AnimationController, Tween, and Hero animations",
+            "Implement implicit animations with AnimatedContainer, AnimatedOpacity, and TweenAnimationBuilder",
+            "Write a platform channel to call a native iOS/Android API from Dart",
+            "Integrate Firebase Cloud Messaging for foreground, background, and terminated state notifications",
+            "Add deep linking support so URLs open specific screens in the app"
+          ],
+          "resources": [
+            "Flutter Animations Docs (flutter.dev/docs/development/ui/animations)",
+            "Firebase for Flutter Docs (firebase.google.com/docs/flutter)",
+            "Flutter Platform Channels Guide (flutter.dev/docs/development/platform-integration)"
+          ]
+        },
+        {
+          "title": "Professional Portfolio",
+          "description": "Ship real apps to the app stores, build a curated GitHub profile, and prepare for technical interviews with a portfolio that proves production-readiness.",
+          "tasks": [
+            "Publish a complete app to Google Play Store and Apple App Store",
+            "Write tests: unit tests for business logic, widget tests for UI, integration tests for flows",
+            "Open-source a Flutter package on pub.dev with README, example, and CHANGELOG",
+            "Record a demo video of your best app and post it on LinkedIn and GitHub",
+            "Prepare for Flutter interviews: explain widget lifecycle, BuildContext, and rendering pipeline"
+          ],
+          "resources": [
+            "pub.dev (Flutter package registry)",
+            "Flutter Testing Docs (flutter.dev/docs/testing)",
+            "Google Play Console & Apple App Store Connect"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "instruction": "Generate a career roadmap for a Cloud Architect (AWS) at intermediate level with 20 hours/week commitment.",
+    "output": {
+      "role": "Cloud Architect (AWS)",
+      "milestones": [
+        {
+          "title": "Cloud & AWS Foundations",
+          "description": "Establish a solid conceptual foundation in cloud computing and the core AWS service categories, including the Well-Architected Framework's five pillars.",
+          "tasks": [
+            "Study the five Well-Architected Framework pillars: operational excellence, security, reliability, performance efficiency, cost optimization",
+            "Set up an AWS account with MFA, billing alerts, and a least-privilege admin IAM user",
+            "Navigate IAM: users, groups, roles, policies, and the principle of least privilege",
+            "Understand AWS global infrastructure: regions, availability zones, edge locations",
+            "Pass the AWS Cloud Practitioner CLF-C02 exam"
+          ],
+          "resources": [
+            "AWS Well-Architected Framework (docs.aws.amazon.com)",
+            "AWS Skill Builder (skillbuilder.aws)",
+            "Stephane Maarek AWS Courses on Udemy"
+          ]
+        },
+        {
+          "title": "Compute & Storage",
+          "description": "Master AWS compute services (EC2, Lambda, ECS) and storage options (S3, EBS, EFS), understanding the trade-offs between each.",
+          "tasks": [
+            "Launch and configure EC2 instances: instance types, security groups, user data scripts, AMIs",
+            "Deploy a serverless function with AWS Lambda, API Gateway, and environment variables",
+            "Build a container workload using ECS Fargate with a task definition and service",
+            "Design an S3 bucket policy with versioning, lifecycle rules, and cross-region replication",
+            "Benchmark EBS vs EFS vs S3 performance for different workload types"
+          ],
+          "resources": [
+            "AWS EC2 Docs (docs.aws.amazon.com/ec2)",
+            "AWS Lambda Docs (docs.aws.amazon.com/lambda)",
+            "Cloud Guru — AWS Courses (acloudguru.com)"
+          ]
+        },
+        {
+          "title": "Networking & Security",
+          "description": "Design secure, highly available network architectures on AWS using VPC, Route 53, CloudFront, WAF, and GuardDuty.",
+          "tasks": [
+            "Design a multi-tier VPC: public subnets (ALB), private subnets (app servers), isolated subnets (databases)",
+            "Configure Route 53 routing policies: weighted, latency-based, failover, and geolocation",
+            "Deploy CloudFront with a custom origin, cache behaviors, and OAC for S3 protection",
+            "Set up AWS WAF rules to block OWASP Top 10 attacks on an ALB",
+            "Enable GuardDuty and investigate a simulated finding in Security Hub"
+          ],
+          "resources": [
+            "AWS VPC Docs (docs.aws.amazon.com/vpc)",
+            "AWS Security Best Practices (AWS Whitepaper)",
+            "Adrian Cantrill AWS Courses (learn.cantrill.io)"
+          ]
+        },
+        {
+          "title": "Managed Services & Databases",
+          "description": "Leverage AWS managed services for databases, messaging, and caching to build resilient, scalable backend architectures.",
+          "tasks": [
+            "Set up an RDS Aurora PostgreSQL cluster with Multi-AZ, read replicas, and automated backups",
+            "Design a DynamoDB table with partition key, sort key, GSIs, and a single-table design pattern",
+            "Implement ElastiCache (Redis) for session caching in front of RDS",
+            "Build an async processing pipeline with SQS, SNS fan-out, and Lambda consumer",
+            "Choose between SQS, SNS, EventBridge, and Kinesis for different messaging requirements"
+          ],
+          "resources": [
+            "AWS DynamoDB Developer Guide (docs.aws.amazon.com/dynamodb)",
+            "The DynamoDB Book (Alex DeBrie)",
+            "AWS RDS Docs (docs.aws.amazon.com/rds)"
+          ]
+        },
+        {
+          "title": "Infrastructure as Code & DevOps",
+          "description": "Automate AWS infrastructure provisioning and management using Terraform and AWS CDK, following GitOps principles.",
+          "tasks": [
+            "Provision a VPC, ECS cluster, and RDS instance using Terraform modules",
+            "Manage Terraform state with S3 backend and DynamoDB state locking",
+            "Define a serverless application stack using AWS CDK in TypeScript",
+            "Set up a CI/CD pipeline with CodePipeline or GitHub Actions deploying to ECS",
+            "Implement drift detection and infrastructure testing with Terratest or CDK Assertions"
+          ],
+          "resources": [
+            "Terraform Docs (developer.hashicorp.com/terraform)",
+            "AWS CDK Docs (docs.aws.amazon.com/cdk)",
+            "Terraform: Up & Running (Yevgeniy Brikman book)"
+          ]
+        },
+        {
+          "title": "Professional Portfolio",
+          "description": "Achieve AWS Solutions Architect certification and build a portfolio of architecture diagrams and deployed reference architectures that demonstrate enterprise-level thinking.",
+          "tasks": [
+            "Pass the AWS Solutions Architect Associate SAA-C03 certification exam",
+            "Build and document a three-tier reference architecture on AWS with Terraform (open-source it)",
+            "Create architecture diagrams using AWS Architecture Icons in draw.io or Lucidchart",
+            "Write 2 architecture decision records (ADRs) documenting trade-offs in real design decisions",
+            "Present a cost optimization analysis for a fictional workload using AWS Cost Explorer"
+          ],
+          "resources": [
+            "AWS Architecture Center (aws.amazon.com/architecture)",
+            "ExamPro AWS Practice Exams (exampro.co)",
+            "AWS Pricing Calculator (calculator.aws)"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "instruction": "Generate a career roadmap for a Data Scientist (Python/R) at beginner level with 15 hours/week commitment.",
+    "output": {
+      "role": "Data Scientist",
+      "milestones": [
+        {
+          "title": "Statistics & Programming Foundations",
+          "description": "Build the quantitative and programming foundation for data science: descriptive statistics, probability, Python, and R basics for data manipulation.",
+          "tasks": [
+            "Master descriptive statistics: mean, median, variance, standard deviation, and percentiles",
+            "Study probability distributions: normal, binomial, Poisson — when to use each",
+            "Complete Python for Data Science: loops, functions, list comprehensions, and OOP basics",
+            "Learn R fundamentals: vectors, data frames, tidyverse piping (%>%), and ggplot2 basics",
+            "Solve 20 statistics problems by hand before using code"
+          ],
+          "resources": [
+            "StatQuest with Josh Starmer on YouTube",
+            "Python for Data Analysis (Wes McKinney book)",
+            "R for Data Science (Hadley Wickham — free online at r4ds.had.co.nz)"
+          ]
+        },
+        {
+          "title": "Data Wrangling & Cleaning",
+          "description": "Develop practical skills for acquiring, cleaning, and transforming messy real-world datasets into analysis-ready form using pandas (Python) and dplyr/tidyr (R).",
+          "tasks": [
+            "Load, inspect, and clean a messy dataset: handle NaN values, duplicates, and outliers",
+            "Use pandas groupby, merge, pivot_table, and melt for complex transformations",
+            "Apply dplyr verbs in R: select, filter, mutate, group_by, summarize, join",
+            "Reshape data with tidyr: pivot_longer, pivot_wider, separate, and unnest",
+            "Write a reusable data cleaning pipeline as a Python class or R function"
+          ],
+          "resources": [
+            "pandas Docs (pandas.pydata.org)",
+            "Tidy Data (Hadley Wickham paper — free PDF)",
+            "DataCamp — Data Manipulation with Python/R"
+          ]
+        },
+        {
+          "title": "Data Visualization & Storytelling",
+          "description": "Communicate analytical findings clearly through static and interactive visualizations, learning when to use each chart type and how to tell a story with data.",
+          "tasks": [
+            "Build publication-quality charts with Matplotlib and Seaborn (Python)",
+            "Create interactive dashboards with Plotly Dash or Shiny (R)",
+            "Study chart selection: when to use bar, line, scatter, heatmap, box plot",
+            "Apply data storytelling principles: lead with the insight, annotate key moments",
+            "Recreate a chart from a data journalism piece (e.g., FiveThirtyEight, The Pudding)"
+          ],
+          "resources": [
+            "Storytelling with Data (Cole Nussbaumer Knaflic book)",
+            "Plotly Docs (plotly.com/python)",
+            "The Pudding (pudding.cool — visual essays for inspiration)"
+          ]
+        },
+        {
+          "title": "Machine Learning for Data Science",
+          "description": "Apply supervised and unsupervised machine learning to real datasets, with a focus on model evaluation, feature engineering, and avoiding common pitfalls.",
+          "tasks": [
+            "Build regression and classification pipelines with scikit-learn and caret (R)",
+            "Apply feature engineering: encoding, scaling, imputation, and feature selection",
+            "Evaluate models correctly: train/val/test split, cross-validation, ROC-AUC, confusion matrix",
+            "Tune hyperparameters with GridSearchCV and Optuna",
+            "Detect and mitigate data leakage in a feature pipeline"
+          ],
+          "resources": [
+            "scikit-learn User Guide (scikit-learn.org/stable/user_guide.html)",
+            "Introduction to Statistical Learning (James et al. — free PDF, ISLR)",
+            "Kaggle Learn — Intermediate Machine Learning (kaggle.com/learn)"
+          ]
+        },
+        {
+          "title": "Advanced Analytics & SQL",
+          "description": "Extend your toolkit with gradient boosting, NLP, time series forecasting, and SQL for querying large-scale data warehouses.",
+          "tasks": [
+            "Build a gradient boosting model with XGBoost and interpret it using SHAP values",
+            "Perform text classification using TF-IDF and spaCy NLP pipeline",
+            "Forecast a time series with Facebook Prophet and evaluate MAPE and RMSE",
+            "Write advanced SQL: CTEs, window functions, subqueries against a BigQuery dataset",
+            "Query and visualize data from Google BigQuery public datasets using Python"
+          ],
+          "resources": [
+            "XGBoost Docs (xgboost.readthedocs.io)",
+            "Prophet Docs (facebook.github.io/prophet)",
+            "Mode Analytics SQL Tutorial (mode.com/sql-tutorial)"
+          ]
+        },
+        {
+          "title": "Professional Portfolio",
+          "description": "Build a data science portfolio that demonstrates end-to-end analytical thinking through Kaggle competition results, published notebooks, and public dashboards.",
+          "tasks": [
+            "Complete 2 Kaggle competitions and write annotated solution notebooks for each",
+            "Publish 3 Jupyter notebooks on Kaggle Kernels with EDA, modeling, and conclusion sections",
+            "Build a public Tableau or Looker Studio dashboard on a topic you care about",
+            "Write 2 data analysis blog posts on Medium or Towards Data Science",
+            "Prepare a 10-minute data story presentation from a dataset of your choice"
+          ],
+          "resources": [
+            "Kaggle (kaggle.com)",
+            "Tableau Public (public.tableau.com)",
+            "Towards Data Science on Medium"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "instruction": "Generate a career roadmap for a DevOps Engineer (Kubernetes/Docker) at intermediate level with 20 hours/week commitment.",
+    "output": {
+      "role": "DevOps Engineer",
+      "milestones": [
+        {
+          "title": "Linux & Networking Foundations",
+          "description": "Master Linux administration and networking fundamentals that underpin every DevOps tool and cloud platform.",
+          "tasks": [
+            "Write bash scripts for common sysadmin tasks: log rotation, backup, user management",
+            "Understand systemd: writing unit files, managing services, and reading journal logs",
+            "Configure iptables/nftables rules and understand firewall zones",
+            "Diagnose network issues using ss, netstat, tcpdump, and curl -v",
+            "Set up SSH key-based auth, configure sshd hardening, and use SSH agent forwarding"
+          ],
+          "resources": [
+            "The Linux Command Line (William Shotts — free online)",
+            "Linux Foundation Training (training.linuxfoundation.org)",
+            "OverTheWire: Bandit (overthewire.org/wargames/bandit)"
+          ]
+        },
+        {
+          "title": "Containerization with Docker",
+          "description": "Build, ship, and run applications in containers using Docker, following security and performance best practices for production-grade images.",
+          "tasks": [
+            "Write a multi-stage Dockerfile that minimizes image size and runs as a non-root user",
+            "Compose a multi-service application with Docker Compose: app, database, cache, reverse proxy",
+            "Understand Docker networking: bridge, host, overlay, and container DNS resolution",
+            "Push images to Docker Hub and AWS ECR with versioned tags",
+            "Scan a container image for vulnerabilities with Trivy and fix critical CVEs"
+          ],
+          "resources": [
+            "Docker Official Docs (docs.docker.com)",
+            "Fireship — Docker in 100 Seconds on YouTube",
+            "TechWorld with Nana — Docker Crash Course on YouTube"
+          ]
+        },
+        {
+          "title": "Kubernetes Core",
+          "description": "Deploy and manage containerized applications on Kubernetes, mastering core objects, networking, and Helm-based package management.",
+          "tasks": [
+            "Deploy a multi-container application using Deployments, Services, ConfigMaps, and Secrets",
+            "Configure ingress with nginx-ingress or Traefik and TLS termination using cert-manager",
+            "Manage applications with Helm: install, upgrade, rollback, and write a custom chart",
+            "Set up RBAC: create service accounts, roles, and role bindings for least-privilege access",
+            "Configure HorizontalPodAutoscaler and resource requests/limits for workloads"
+          ],
+          "resources": [
+            "Kubernetes Official Docs (kubernetes.io/docs)",
+            "TechWorld with Nana — Kubernetes Full Course on YouTube",
+            "Helm Docs (helm.sh/docs)"
+          ]
+        },
+        {
+          "title": "CI/CD Pipelines",
+          "description": "Automate build, test, and deployment workflows with modern CI/CD tooling, implementing GitOps practices for declarative, auditable deployments.",
+          "tasks": [
+            "Build a GitHub Actions workflow: lint, test, build Docker image, push to registry, deploy",
+            "Implement environment promotion: dev → staging → prod with manual approval gates",
+            "Set up ArgoCD for GitOps: sync a Kubernetes app from a Git repo automatically",
+            "Write a rollback strategy triggered by a failed health check post-deploy",
+            "Measure and improve pipeline performance: parallelize jobs, cache dependencies"
+          ],
+          "resources": [
+            "GitHub Actions Docs (docs.github.com/actions)",
+            "ArgoCD Docs (argo-cd.readthedocs.io)",
+            "GitOps and Kubernetes (book by Billy Yuen et al.)"
+          ]
+        },
+        {
+          "title": "Observability & Platform Security",
+          "description": "Instrument systems for full observability — metrics, logs, traces — and enforce security policies across the Kubernetes platform.",
+          "tasks": [
+            "Deploy Prometheus + Grafana stack and write PromQL alerts for SLO breach",
+            "Instrument an application with OpenTelemetry SDK and visualize traces in Jaeger",
+            "Set up an ELK/EFK stack for centralized log aggregation and create log-based alerts",
+            "Enforce Kubernetes pod security with OPA/Gatekeeper policies (no root, no latest tag)",
+            "Run Falco for runtime security and write a custom rule to detect shell spawning in containers"
+          ],
+          "resources": [
+            "Prometheus Docs (prometheus.io/docs)",
+            "Grafana Docs (grafana.com/docs)",
+            "OpenTelemetry Docs (opentelemetry.io/docs)"
+          ]
+        },
+        {
+          "title": "Professional Portfolio",
+          "description": "Demonstrate production-grade DevOps skills through a CKA certification, a public GitOps reference repository, and documented runbooks.",
+          "tasks": [
+            "Pass the Certified Kubernetes Administrator (CKA) exam",
+            "Open-source a production-ready Kubernetes reference architecture on GitHub with full docs",
+            "Write a runbook for a production incident: database failover, pod OOM, deployment rollback",
+            "Build a developer platform demo: one-click app deployment from git push to running pod",
+            "Present a cost optimization report for a Kubernetes cluster using Kubecost"
+          ],
+          "resources": [
+            "Killer.sh CKA Simulator (killer.sh)",
+            "Kubecost (kubecost.com)",
+            "roadmap.sh/devops"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "instruction": "Generate a career roadmap for a Digital Marketing Strategist at beginner level with 10 hours/week commitment.",
+    "output": {
+      "role": "Digital Marketing Strategist",
+      "milestones": [
+        {
+          "title": "Marketing Foundations",
+          "description": "Build a solid understanding of marketing principles, buyer psychology, and strategic frameworks that apply across all digital channels.",
+          "tasks": [
+            "Study the marketing funnel: awareness, consideration, decision, retention, advocacy",
+            "Learn buyer psychology: social proof, scarcity, reciprocity, authority, and cognitive biases",
+            "Define a brand positioning statement using the ICP (Ideal Customer Profile) framework",
+            "Map a customer journey for a product from first touch to post-purchase",
+            "Analyze 3 competitor marketing strategies and document their messaging, channels, and offers"
+          ],
+          "resources": [
+            "Influence: The Psychology of Persuasion (Robert Cialdini book)",
+            "HubSpot Academy — Digital Marketing Certification (academy.hubspot.com)",
+            "Marketing Made Simple (Donald Miller / StoryBrand)"
+          ]
+        },
+        {
+          "title": "SEO & Content Strategy",
+          "description": "Learn to drive organic search traffic through technical SEO, keyword strategy, and a content calendar that ranks and converts.",
+          "tasks": [
+            "Conduct keyword research using Ahrefs or Semrush: search volume, keyword difficulty, intent",
+            "Audit a website's technical SEO: crawlability, page speed, Core Web Vitals, structured data",
+            "Write 3 SEO-optimized blog posts targeting informational, navigational, and transactional queries",
+            "Build an internal linking structure and submit an XML sitemap to Google Search Console",
+            "Track keyword rankings weekly and adjust content based on SERP feature opportunities"
+          ],
+          "resources": [
+            "Ahrefs Academy (ahrefs.com/academy)",
+            "Google Search Central Docs (developers.google.com/search)",
+            "Backlinko Blog (backlinko.com — Brian Dean)"
+          ]
+        },
+        {
+          "title": "Social Media & Community",
+          "description": "Build engaged audiences on social platforms through platform-native content strategies, community management, and creator economy principles.",
+          "tasks": [
+            "Develop a platform-specific content strategy for LinkedIn, Instagram, and TikTok",
+            "Study the algorithm mechanics of each platform and optimize for reach vs. engagement",
+            "Create a 30-day content calendar with content pillars, formats, and posting cadence",
+            "Engage with a niche community: reply, DM, collaborate with micro-creators",
+            "Analyze post performance with native analytics and identify top-performing formats"
+          ],
+          "resources": [
+            "Later Blog (later.com/blog — social media strategy)",
+            "Creator Economy Newsletter (by Lia Haberman)",
+            "LinkedIn Creator Mode Guide (linkedin.com)"
+          ]
+        },
+        {
+          "title": "Paid Advertising Campaigns",
+          "description": "Run profitable paid campaigns on Google and Meta by mastering targeting, creative testing, bidding strategies, and performance analysis.",
+          "tasks": [
+            "Set up a Google Search campaign: keyword match types, negative keywords, ad extensions",
+            "Build a Meta Ads campaign: audience targeting, lookalikes, creative formats, and placement",
+            "Run an A/B test on 3 ad creatives and document the winning formula",
+            "Understand bidding strategies: manual CPC, target CPA, target ROAS — when to use each",
+            "Calculate ROAS, CPA, and LTV:CAC ratio for a campaign and optimize accordingly"
+          ],
+          "resources": [
+            "Google Skillshop — Google Ads Certification (skillshop.google.com)",
+            "Meta Blueprint (facebook.com/business/learn)",
+            "Marketing Against the Grain Podcast (HubSpot)"
+          ]
+        },
+        {
+          "title": "Analytics & Data-Driven Growth",
+          "description": "Measure the full marketing funnel with GA4, build reporting dashboards in Looker Studio, and apply CRO principles to improve conversion rates.",
+          "tasks": [
+            "Set up GA4 with custom events, conversions, and funnel exploration reports",
+            "Build a Looker Studio marketing dashboard: traffic, leads, conversions, CAC by channel",
+            "Apply attribution modeling: last-click vs. data-driven — understand the difference",
+            "Run a conversion rate optimization (CRO) test on a landing page using heatmaps (Hotjar)",
+            "Write a monthly marketing performance report with insights and next-period recommendations"
+          ],
+          "resources": [
+            "Google Analytics Academy (analytics.google.com/analytics/academy)",
+            "Looker Studio Docs (lookerstudio.google.com)",
+            "CXL Institute — CRO Mini-Degree (cxl.com)"
+          ]
+        },
+        {
+          "title": "Professional Portfolio",
+          "description": "Package your skills into a results-driven portfolio with measurable case studies, certifications, and a personal brand that attracts clients or employers.",
+          "tasks": [
+            "Write 3 marketing case studies showing before/after metrics (organic traffic, leads, ROAS)",
+            "Earn Google Analytics 4 and Google Ads certifications",
+            "Build a personal brand: LinkedIn content series documenting your marketing experiments",
+            "Create a portfolio site (Notion or Webflow) with client/project outcomes highlighted",
+            "Prepare a campaign pitch deck for a mock client showing strategy, budget, and projected ROI"
+          ],
+          "resources": [
+            "Google Skillshop Certifications (skillshop.google.com)",
+            "Webflow University (university.webflow.com)",
+            "Notion (notion.so — free portfolio templates)"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "instruction": "Generate a career roadmap for a Product Manager (Tech Focus) at beginner level with 15 hours/week commitment.",
+    "output": {
+      "role": "Product Manager",
+      "milestones": [
+        {
+          "title": "PM Foundations & Frameworks",
+          "description": "Build a mental model for product management: what PMs do, how they think, and the core frameworks used to make product decisions.",
+          "tasks": [
+            "Read Inspired by Marty Cagan and summarize the 5 biggest takeaways",
+            "Learn the Jobs-to-be-Done framework and apply it to 3 products you use daily",
+            "Study the Kano model for feature prioritization: basic needs, performance, and delighters",
+            "Understand the difference between output-focused (features) and outcome-focused (value) product thinking",
+            "Shadow a product team or PM for a week and document their daily decision-making process"
+          ],
+          "resources": [
+            "Inspired: How to Create Tech Products Customers Love (Marty Cagan book)",
+            "Lenny's Newsletter (lennysnewsletter.com)",
+            "Product School YouTube Channel"
+          ]
+        },
+        {
+          "title": "User Research & Problem Discovery",
+          "description": "Develop the ability to find, frame, and validate real user problems through structured research before building any solutions.",
+          "tasks": [
+            "Write a user interview guide with 8–10 open-ended, non-leading questions",
+            "Conduct 5 user interviews and synthesize findings into an affinity diagram",
+            "Build user personas and Jobs-to-be-Done statements from research data",
+            "Create an assumption map: separate facts, assumptions, and hypotheses for a problem",
+            "Validate your top hypothesis with a smoke test (landing page, fake door) before committing to build"
+          ],
+          "resources": [
+            "The Mom Test (Rob Fitzpatrick book)",
+            "UX Research Checklists — Nielsen Norman Group (nngroup.com)",
+            "Maze User Research Platform (maze.co — free tier)"
+          ]
+        },
+        {
+          "title": "Execution & Agile Delivery",
+          "description": "Learn how to run a product team's delivery process: writing specs, prioritizing backlogs, running sprint ceremonies, and shipping iteratively.",
+          "tasks": [
+            "Write 5 user stories with acceptance criteria in proper Given/When/Then format",
+            "Prioritize a product backlog using the RICE scoring framework (Reach, Impact, Confidence, Effort)",
+            "Facilitate a sprint planning, daily standup, review, and retrospective",
+            "Use Linear or Jira to manage a backlog with epics, stories, and tasks",
+            "Write a product spec (PRD) for a feature: problem, goals, non-goals, and success metrics"
+          ],
+          "resources": [
+            "Linear Docs (linear.app/docs)",
+            "Scrum Guide (scrumguides.org — free)",
+            "Product Management Fundamentals — Atlassian University (atlassian.com/university)"
+          ]
+        },
+        {
+          "title": "Data, Metrics & Experimentation",
+          "description": "Make data-informed product decisions using OKRs, KPIs, funnel analysis, and A/B testing frameworks.",
+          "tasks": [
+            "Write 3 product OKRs with measurable key results tied to business outcomes",
+            "Build a product metrics tree: leading vs. lagging indicators for a SaaS product",
+            "Set up a funnel in Mixpanel or Amplitude and identify the biggest drop-off step",
+            "Design an A/B test: hypothesis, control, variant, sample size, and success criteria",
+            "Present a data-backed product decision using a decision document (the Amazon 6-pager format)"
+          ],
+          "resources": [
+            "Amplitude Academy (amplitude.com/academy)",
+            "Measure What Matters (John Doerr book — OKRs)",
+            "Reforge — Product Analytics Course (reforge.com)"
+          ]
+        },
+        {
+          "title": "Technical Depth for PMs",
+          "description": "Build enough technical knowledge to collaborate effectively with engineers, make informed trade-off decisions, and understand system constraints.",
+          "tasks": [
+            "Learn REST API fundamentals: request/response, HTTP methods, status codes, and auth",
+            "Read an API documentation (e.g., Stripe, Twilio) and map a feature to its API calls",
+            "Study basic system design concepts: databases, caching, queues, and scalability",
+            "Write SQL queries to answer product questions: DAU, retention, feature adoption",
+            "Participate in a technical sprint planning and ask clarifying questions about engineering estimates"
+          ],
+          "resources": [
+            "Stripe API Docs (stripe.com/docs/api — as a reference example)",
+            "SQL for Data Analysis — Mode Analytics Tutorial (mode.com/sql-tutorial)",
+            "ByteByteGo System Design Newsletter (blog.bytebytego.com)"
+          ]
+        },
+        {
+          "title": "Professional Portfolio",
+          "description": "Build a product portfolio that demonstrates your thinking, process, and impact through documented case studies, certifications, and a compelling PM narrative.",
+          "tasks": [
+            "Write 3 product case studies: problem, research, solution, metrics, and learnings",
+            "Build a portfolio site on Notion or Webflow showcasing your case studies",
+            "Earn a PSPO (Professional Scrum Product Owner) or PMC certification",
+            "Prepare for PM interviews: STAR stories, product critique, estimation, and strategy questions",
+            "Contribute to an open-source product community (Product School, Mind the Product forums)"
+          ],
+          "resources": [
+            "Scrum.org — PSPO Certification (scrum.org)",
+            "Stellar Peers — PM Interview Prep (stellarpeers.com)",
+            "PM Portfolio Examples — Bestfolios.com"
+          ]
         }
       ]
     }
