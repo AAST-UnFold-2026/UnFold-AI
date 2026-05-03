@@ -16,7 +16,7 @@ client = Groq(api_key=GROQ_API_KEY)
 # Configuration
 INPUT_FILE = 'data/golden_roadmaps.json'
 OUTPUT_FILE = 'data/training_data.jsonl'
-MODEL = "llama-3.3-70b-versatile"
+MODEL = "llama-3.1-8b-instant"
 
 def generate_roadmap(role):
     prompt = f"""
@@ -58,11 +58,27 @@ def generate_roadmap(role):
 def main():
     print(f"🚀 Starting dataset scaling for {len(ROLES)} roles...")
     
-    # Load existing to avoid duplicates if needed (optional)
-    processed_count = 0
+    # Load existing roles to avoid duplicates
+    existing_roles = set()
+    if os.path.exists(OUTPUT_FILE):
+        with open(OUTPUT_FILE, 'r') as f:
+            for line in f:
+                try:
+                    data = json.loads(line)
+                    role_name = data.get('output', {}).get('role')
+                    if role_name:
+                        existing_roles.add(role_name)
+                except:
+                    continue
     
+    print(f"ℹ️ Found {len(existing_roles)} existing roadmaps. Skipping duplicates.")
+    
+    processed_count = 0
     with open(OUTPUT_FILE, 'a') as f:
         for i, role in enumerate(ROLES):
+            if role in existing_roles:
+                continue
+                
             print(f"[{i+1}/{len(ROLES)}] Generating: {role}...", end="", flush=True)
             
             roadmap = generate_roadmap(role)
