@@ -1,0 +1,20 @@
+# Large Model Weights (DO NOT PUSH)
+*.bin
+*.pth
+*.onnx
+*.safetensors
+*.gguf
+checkpoints/
+models/
+
+# Environment & Dependencies
+.env
+node_modules/
+__pycache__/
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# OS Specific
+.DS_Store
+Thumbs.db

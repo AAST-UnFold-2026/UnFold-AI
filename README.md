@@ -13,8 +13,12 @@ We are currently generating "Golden Roadmaps" to fine-tune a Llama 3 model.
 
 ### How to contribute:
 1. Use the "Master Prompt" with Claude Pro / GPT-4 to generate roadmap JSONs.
-2. Save the output as `data/golden_roadmaps_v1.json`.
-3. Ensure the JSON structure matches the `Milestone` interface in the frontend.
+2. Save the output as `data/golden_roadmaps.json`.
+3. Run the validation script: `python3 scripts/validate_roadmaps.py`.
+4. Ensure the JSON structure matches the `Milestone` interface in the frontend.
+
+### ⚠️ Git Note
+This is a dedicated repository (`UnFold-AI`). DO NOT push model weights (`.bin`, `.safetensors`) as they are ignored by `.gitignore`. Keep only code, notebooks, and small datasets here.
 
 ## 🛠️ Tools Used
 - **Ollama**: For local model testing.
