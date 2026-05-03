@@ -1,0 +1,22 @@
+[
+  {
+    "instruction": "Generate a career roadmap for a Frontend Engineer at beginner level.",
+    "output": {
+      "role": "Frontend Engineer",
+      "milestones": [
+        {
+          "title": "Foundation of the Web",
+          "description": "Learn how the internet works and master the structure and styling of web pages.",
+          "tasks": ["Semantic HTML5", "CSS Box Model", "Flexbox & Grid"],
+          "resources": ["MDN Web Docs", "FreeCodeCamp"]
+        },
+        {
+          "title": "Modern JavaScript",
+          "description": "Move beyond basic scripts to understanding ES6+, async/await, and DOM manipulation.",
+          "tasks": ["ES6 Modules", "Fetch API", "Closures & Scope"],
+          "resources": ["JavaScript.info", "Eloquent JavaScript"]
+        }
+      ]
+    }
+  }
+]
